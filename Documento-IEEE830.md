@@ -183,3 +183,25 @@ Este documento se divide en varias secciones para proporcionar una comprensión 
 
 ### 2.1 Perspectiva del producto
 
+El sistema "Tienda Full" será un producto diseñado para operar en entornos web, lo que garantizará su acceso y utilización de manera rápida y eficaz a través de navegadores web convencionales. Esto permite a los administradores y usuarios acceder a las funcionalidades del sistema desde cualquier lugar con conexión a Internet, sin necesidad de instalar software adicional en sus dispositivos.
+
+### 2.2 Características de los usuarios
+
+|  Tipo de usuario  | Formación | Actividades | 
+|-------------------|-----------|-------------| 
+| Administrador     | Manejo de herramientas informáticas | Administración del sistema, CRUD de productos |
+| Cliente           | MUso de entornos web | Visualización del catálogo, elección de productos, comprar de los mismos, revisar compras, etc. |
+
+### 2.3 Restricciones
+
+- Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, Python y MySQL.
+
+- El sistema se diseñará según el modelo cliente/servidor.
+
+- Optimizado para funcionar en navegadores web modernos como Google Chrome, Mozilla Firefox, Safari y Microsoft Edge. La compatibilidad con versiones antiguas de estos navegadores puede estar limitada.
+
+-  La utilización efectiva del sistema requiere una conexión a Internet estable. La falta de conexión puede afectar la capacidad de los usuarios para acceder y utilizar las funcionalidades del sistema.
+
+## 3. Requisitos específicos
+
+### 3.1 Product Backlog
