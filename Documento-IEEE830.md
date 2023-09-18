@@ -205,3 +205,33 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
 ## 3. Requisitos específicos
 
 ### 3.1 Product Backlog
+
+
+
+### 3.2 Sprints
+
+<table>
+  <tbody>
+    <tr>
+      <td>N° de sprint</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Sprint Backlog</td>
+      <td>[Acceso al sprint backlog](https://docs.google.com/spreadsheets/d/1FpjBaxzRVkHmdUPyz2rHew2kTEfPROsq/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true)</td>
+    </tr>
+    <tr>
+      <td>Responsabilidades </td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Calendario</td>
+      <td>Cierre semana del 18/9</td>
+    </tr>
+    <tr>
+      <td>Inconvenientes: </td>
+      <td>-</td>
+    </tr>
+  </tbody>
+<table>
+
