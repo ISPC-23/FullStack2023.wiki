@@ -206,7 +206,7 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
 
 ### 3.1 Product Backlog
 
-
+[Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1M3a6IwL7xL24GgMTdAnBxpBUCi7d-87F/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true)
 
 ### 3.2 Sprints
 
@@ -218,7 +218,7 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td>[Acceso al sprint backlog](https://docs.google.com/spreadsheets/d/1FpjBaxzRVkHmdUPyz2rHew2kTEfPROsq/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true)</td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1FpjBaxzRVkHmdUPyz2rHew2kTEfPROsq/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -234,4 +234,3 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
     </tr>
   </tbody>
 <table>
-
