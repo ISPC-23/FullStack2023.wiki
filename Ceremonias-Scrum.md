@@ -45,11 +45,32 @@ medida que se van completando).
 
 ### Review
 
+**_Fecha_**: 19/09/23
+
+**_Participa el total de los integrantes_**
+
+- Para dividirnos mejor el trabajo y a la vez sea más ágil el proceso de desarrollo separamos los participantes en frontend y backend, en cada sprint los roles se intercambiarán así todos participamos de cada proceso en los distintos stacks
+- Ambos equipos presentan a los demás los avances realizados, explicando cada funcionalidad
+- Verificamos que hayamos alcanzado el goal del sprint
+- Leemos entre todos las historias de usuario, verificando que los issues pertenecientes a cada una se hayan realizado acorde al planning
+- Confirmamos el 100% del milestone correspondiente al sprint 1
+- Espacio de preguntas y respuestas acerca de lo realizo y pautas para el próximo sprint
+- Revisamos y acomodamos el product backlog
+
 ### Retrospective
 
+**_Fecha_**: 21/09/23
+
+**_Participa el total de los integrantes_**
+
+- Se resaltó la comunicación y división de tareas dentro del equipo.
+- Si bien el goal estaba predefinido por el ISPC, se llegó a la conclusión que la planificación y la estimación de tareas fue adecuada al sprint 1
+- Se habló sobre la calidad del código y se pautó como nombrar archivos y carpetas en un formato común a todos.
+- Se habló sobre la velocidad del equipo y la importancia de mantener un ritmo sostenible de trabajo.
+- Se acordó evitar la sobrecarga de trabajo y mantener un enfoque en la calidad sobre la cantidad.
 
 ***
-
+***
 
 ## Sprint 2
 
