@@ -234,3 +234,28 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
     </tr>
   </tbody>
 <table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>N° de sprint</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Sprint Backlog</td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1kLFrVX2m9ONUy4NQ7IMBOxDbjHv8J4__/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
+    </tr>
+    <tr>
+      <td>Responsabilidades </td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Calendario</td>
+      <td>Cierre semana del 16/10</td>
+    </tr>
+    <tr>
+      <td>Inconvenientes: </td>
+      <td>-</td>
+    </tr>
+  </tbody>
+<table>
