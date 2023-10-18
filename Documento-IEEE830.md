@@ -10,7 +10,7 @@ Proyecto: Sitio de E-commerce para bicicletería "Tienda Full"
 
 |  Fecha  | Revisión | Autor | Verificado dep. Calidad |
 |---------|----------|-------|-------------------------| 
-| 13/9/23 |  1.0.0   | Ancillotti, Barletta, Blasiche, Cabrera, Castillo, Krenn, Liendo, Olavarria | ✔️ | 
+| 13/9/23 |  1.0.0   | Ancillotti, Barletta, Blasiche, Cabrera, Castillo, Krenn, Liendo | ✔️ | 
 
 ## 1. Introducción
 
@@ -111,13 +111,6 @@ El presente documento tiene como propósito definir las especificaciones funcion
       <td>Estudiante</td>
       <td>Diseño y programación</td>
       <td>g3rm6n@gmail.com</td>
-    </tr>
-    <tr>
-      <td>Olavarria Andres</td>
-      <td>Desarrollador</td>
-      <td>Estudiante</td>
-      <td>Diseño y programación</td>
-      <td>andresolavarria89@gmail.com</td>
     </tr>
   </tbody>
 <table>
