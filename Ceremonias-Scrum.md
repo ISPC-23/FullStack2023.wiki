@@ -76,6 +76,32 @@ medida que se van completando).
 
 ### Planning
 
+**Fecha:** 25/09/23
+
+**Participantes:** El total de los integrantes
+
+- Se establece el sprint goal: "Implementar la funcionalidad de registro de usuarios".
+- Se revisa el product backlog y se priorizan las historias de usuario que se implementarán en este sprint.
+- Se estima el trabajo necesario para completar cada historia de usuario.
+- Se crea el sprint backlog, que incluye las historias de usuario seleccionadas, sus estimaciones y las tareas necesarias para completarlas.
+- Se actualiza el tablero de tareas para reflejar el trabajo pendiente y realizado.
+
 ### Review
 
+**Fecha:** 19/10/23
+
+**Participantes:** El total de los integrantes
+
+- Se presenta el trabajo realizado durante el sprint.
+- Se verifica que el sprint goal se haya alcanzado.
+- Se recopilan comentarios de los stakeholders.
+
 ### Retrospective
+
+**Fecha:** 20/10/23
+
+**Participantes:** El total de los integrantes
+
+- Se discuten los aspectos positivos y negativos del sprint.
+- Se identifican oportunidades de mejora.
+- Se establecen acciones para implementar las mejoras identificadas.
