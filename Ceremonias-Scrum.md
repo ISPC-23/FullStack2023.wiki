@@ -96,12 +96,27 @@ medida que se van completando).
 - Se verifica que el sprint goal se haya alcanzado.
 - Se recopilan comentarios de los stakeholders.
 
-### Retrospective
+### Retrospective - 
 
-**Fecha:** 20/10/23
+**Fecha:**  20/10/23
 
 **Participantes:** El total de los integrantes
 
-- Se discuten los aspectos positivos y negativos del sprint.
-- Se identifican oportunidades de mejora.
-- Se establecen acciones para implementar las mejoras identificadas.
+#### Aspectos Positivos
+
+1. **Comunicación:** Se notó una mejora en la comunicación dentro del equipo en comparación con el Sprint anterior.
+2. **Planificación y Estimación:** La planificación y la estimación de tareas se realizaron de manera efectiva en el Sprint 1.
+3. **Calidad del Código:** Se ha comenzado a establecer un formato común para nombrar archivos y carpetas, lo que contribuirá a la calidad del código a largo plazo.
+4. **Enfoque en la Calidad:** Se reconoció la importancia de mantener un enfoque en la calidad sobre la cantidad de trabajo.
+
+#### Aspectos a Mejorar
+
+1. **Colaboración Frontend-Backend:** A pesar de los intercambios de roles, algunas áreas de colaboración entre el equipo frontend y backend pueden mejorarse para una mayor sinergia.
+2. **Definición del Sprint Goal:** Asegurarse de que el Sprint Goal esté claramente definido y comunicado al equipo al comienzo del Sprint.
+3. **Velocidad del Equipo:** Continuar trabajando en mantener un ritmo sostenible de trabajo y evitar la sobrecarga de tareas.
+
+#### Plan de Acción para el Siguiente Sprint
+
+1. **Colaboración Frontend-Backend:** Para el próximo Sprint, fomentaremos una mayor colaboración y comprensión mutua entre los equipos frontend y backend, lo que mejorará la integración y la sinergia.
+2. **Definición del Sprint Goal:** Al comienzo del próximo Sprint, aseguraremos que el Sprint Goal se comunique claramente a todo el equipo para mantener un enfoque compartido.
+3. **Velocidad del Equipo:** Mantendremos un enfoque en la calidad sobre la cantidad y nos aseguraremos de que el trabajo sea sostenible. Evitaremos la sobrecarga de tareas y mantendremos un ritmo constante.
